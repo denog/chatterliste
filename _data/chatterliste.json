@@ -3956,12 +3956,7 @@
             "UNIX-RIPE"
         ],
         "ASN": [],
-        "Organisation": [
-            {
-                "url": "https://moriz.de/",
-                "name": "moriz GmbH"
-            }
-        ]
+        "Organisation": []
     },
     {
         "Nick": "rob",
